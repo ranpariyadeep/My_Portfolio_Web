@@ -1,0 +1,332 @@
+/* General Styling remains the same */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Consolas', 'Monaco', monospace;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #f0f0f0; 
+    overflow-x: hidden; 
+}
+
+.terminal-wrapper {
+    width: 95%;
+    max-width: 1000px;
+    height: 85vh;
+    background-color: #000000;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(173, 216, 230, 0.3);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative; 
+}
+
+/* Subtle background image remains the same */
+.terminal-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('Gemini_Generated_Image_y3kf8py3kf8py3kf.jpg'); 
+    background-size: cover; 
+    background-position: center;
+    opacity: 0.05; 
+    z-index: 0; 
+}
+
+
+/* Terminal Header remains the same */
+.terminal-header {
+    background-color: #333;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    z-index: 1;
+}
+
+.terminal-buttons span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 5px;
+    cursor: default;
+}
+.terminal-button.red { background-color: #ff5f56; }
+.terminal-button.yellow { background-color: #ffbd2e; }
+.terminal-button.green { background-color: #27c93f; }
+
+.terminal-title {
+    color: #ccc;
+    font-size: 0.9em;
+}
+
+.terminal-controls i {
+    color: #ccc;
+    margin-left: 10px;
+    cursor: default;
+    opacity: 0; 
+}
+
+/* Terminal Navigation - UPDATED FOR CV BUTTON */
+.terminal-nav {
+    background-color: #222;
+    padding: 8px 15px;
+    border-bottom: 1px solid #444;
+    z-index: 1;
+    display: flex; /* Use flexbox */
+    justify-content: space-between; /* Space out the list and the button */
+    align-items: center;
+}
+
+.terminal-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.terminal-nav li {
+    margin-right: 20px;
+}
+
+.terminal-nav a {
+    color: #ADD8E6;
+    text-decoration: none;
+    font-size: 0.9em;
+    padding: 3px 0;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.terminal-nav a:hover {
+    color: #ffffff; 
+}
+
+.terminal-nav a::before { 
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    background-color: #ADD8E6;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.terminal-nav a:hover::before {
+    visibility: visible;
+    width: 100%;
+}
+
+/* CV Button Styling */
+.cv-button {
+    background-color: #000; /* Black background */
+    color: #90EE90; /* Light green text */
+    padding: 5px 10px;
+    border: 1px solid #90EE90;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.8em;
+    transition: background-color 0.2s, color 0.2s;
+    font-weight: bold;
+}
+
+.cv-button:hover {
+    background-color: #90EE90;
+    color: #000;
+}
+
+
+/* Terminal Body - Output Area remains the same */
+.terminal-body {
+    flex-grow: 1;
+    padding: 15px;
+    overflow-y: auto; 
+    font-size: 0.9em;
+    line-height: 1.6;
+    word-wrap: break-word; 
+    color: #f0f0f0; 
+    z-index: 1; 
+}
+
+/* FIX: Ensure automatic line wrapping within the <pre> tag output */
+.terminal-body .command-output {
+    white-space: pre-wrap !important; 
+}
+
+.terminal-body p {
+    margin: 0 0 5px 0;
+}
+
+.terminal-body pre {
+    margin: 0;
+    font-family: inherit; 
+    color: inherit;
+}
+
+.terminal-body pre a {
+    color: #90EE90;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.terminal-body pre a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.blink {
+    animation: blink-caret 1s step-end infinite;
+}
+
+@keyframes blink-caret {
+    from, to { border-right-color: transparent; }
+    50% { border-right-color: #f0f0f0; } 
+}
+
+.command-input {
+    color: #90EE90; 
+    font-weight: bold;
+}
+
+.command-output {
+    color: #f0f0f0; 
+}
+
+/* Styling for Summary Blockquotes remains the same */
+.command-output blockquote {
+    border-left: 3px solid #ADD8E6; 
+    margin: 10px 0 10px 0;
+    padding-left: 15px;
+    color: #f0f0f0;
+    font-style: italic;
+    background-color: #111111;
+    white-space: pre-wrap;
+}
+
+.command-output h3 {
+    color: #ADD8E6;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-decoration: underline;
+}
+
+.command-output strong {
+    color: #ADD8E6;
+}
+
+.error-output {
+    color: #ff5f56; 
+}
+
+/* Terminal Footer remains the same */
+.terminal-footer {
+    background-color: #222;
+    padding: 8px 15px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #aaa;
+    font-size: 0.8em;
+    z-index: 1; 
+}
+
+.terminal-footer p {
+    margin: 0;
+}
+
+.footer-name {
+    color: #ADD8E6; 
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.footer-name:hover {
+    color: #ffffff;
+}
+
+.footer-links a {
+    color: #ADD8E6; 
+    margin-left: 15px;
+    font-size: 1.1em;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* Scrollbar customization remains the same */
+.terminal-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+.terminal-body::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+.terminal-body::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 4px;
+    border: 2px solid #000000;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .terminal-wrapper {
+        width: 95%;
+        max-width: 95%; 
+        height: 90vh;
+    }
+
+    /* Adjust nav for smaller screens */
+    .terminal-nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .terminal-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        order: 2; /* Put links below the button on small screens */
+    }
+
+    .cv-button-container {
+        width: 100%;
+        text-align: center;
+        order: 1; /* Put button on top on small screens */
+    }
+
+    .terminal-nav li {
+        margin: 5px 10px;
+    }
+
+    /* Footer and Title remain the same for small screens */
+    .terminal-footer {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .terminal-footer p {
+        text-align: center;
+    }
+    .footer-links {
+        margin-top: 5px;
+    }
+    .terminal-title {
+        display: none;
+    }
+}

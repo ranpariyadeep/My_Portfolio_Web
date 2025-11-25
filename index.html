@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Ranpariya | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="terminal-wrapper">
+        <div class="terminal-header">
+            <div class="terminal-buttons">
+                <span class="terminal-button red"></span>
+                <span class="terminal-button yellow"></span>
+                <span class="terminal-button green"></span>
+            </div>
+            <div class="terminal-title">deep@macbook: ~</div>
+            <div class="terminal-controls">
+                <i class="fas fa-minus"></i>
+                <i class="fas fa-expand-alt"></i>
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        <div class="terminal-nav">
+            <ul>
+                <li><a href="#" data-command="home.txt">home</a></li>
+                <li><a href="#" data-command="skills.txt">skills</a></li>
+                <li><a href="#" data-command="experiences.txt">experiences</a></li>
+                <li><a href="#" data-command="education.txt">education</a></li>
+                <li><a href="#" data-command="contact.txt">contact</a></li>
+            </ul>
+            <div class="cv-button-container">
+                <a href="Deep_Ranpariya_CV.pdf" download class="cv-button">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+            </div>
+        <div class="terminal-body">
+            <div class="terminal-output" id="terminal-output">
+                <p>deep@macbook:~<span class="blink">_</span></p>
+            </div>
+        </div>
+        <div class="terminal-footer">
+            <p>Designed and Developed by <a href="https://www.linkedin.com/in/ranpariyadeep" target="_blank" class="footer-name">Deep Ranpariya</a></p>
+            <div class="footer-links">
+                <a href="https://github.com/ranpariyadeep" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ranpariyadeep" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:deepranpariyad@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const terminalOutput = document.getElementById('terminal-output');
+// Target only the links within the navigation's <ul> element
+        const navLinks = document.querySelectorAll('.terminal-nav ul li a');        
+        const commands = {
+            'home.txt': `
+Name        : Deep Ranpariya
+Role        : Computer Science Student | Full-stack Enthusiast
+Location    : Gaimersheim, Bavaria, Germany
+
+> Summary:
+> Highly motivated Computer Science (Informatik) student at Technische Hochschule Ingolstadt.
+> Specializing in full-stack development and robust application architecture.
+> Creator of the WanderLust full-stack hotel-booking platform.
+> Proficient in Node.js, Express.js, MongoDB, Java OOP, and C.
+
+Status      : Currently looking for **Internship** and **Working Student** roles in software development.
+Languages   : German (Bilingual), English (Fluent)
+`,
+            'skills.txt': `
+### Technical Skills
+
+• Programming Languages: Java OOP, Python, JavaScript, PHP, C
+• Frameworks / Libraries: REST API, Express.js, Node.js, React (Basics), Bootstrap, Tailwind CSS (Basics)
+• Databases: MySQL, MongoDB, PostgreSQL
+• Tools & Environments: GitHub, Eclipse, Linux (Shell)
+• Core Competencies: Data Structures and Algorithms (DSA), Object-Oriented Programming (OOP), Problem-Solving
+`,
+            'experiences.txt': `
+Project     : WanderLust: Fullstack Hotel-Booking Platform
+Link        : <a href="https://fullstack-hotel-booking-zzvk.onrender.com/listings" target="_blank">Live Demo</a>
+Dates       : Jun 2025 - Nov 2025
+Description : A comprehensive web application for managing and browsing property listings. It features user &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; accounts, new listing posts, property searching, and user reviews. Built with a modern interface, <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;secure authentication, and dynamic content rendering.
+Skills      : Node.js, Express.js, MongoDB, EJS, REST APIs
+
+Project     : Chat App - Web Development
+Link        : <a href="https://github.com/ranpariyadeep" target="_blank">GitHub Repository</a>
+Dates       : Oct 2024 - Jan 2025 (Associated with TH Ingolstadt)
+Description : Developed a fully functional chat application using HTML, CSS, JavaScript, Bootstrap, and PHP for <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;backend integration. Implemented core features like login, registration, and  <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; user list management.
+Skills      : PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
+
+Project     : MP3 Player (Java OOP)
+Link        : <a href="https://github.com/ranpariyadeep" target="_blank">GitHub Repository</a>
+Dates       : Mar 2024 - Jun 2024 (Associated with TH Ingolstadt)
+Description : Developed a powerful MP3 player in Java leveraging Object-Oriented Programming (OOP) principles. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Designed a robust class structure using Inheritance to handle various audio file formats (MP3,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WAV, FLAC).
+Skills      : Java, Object-Oriented Programming (OOP), JUnit
+
+Project     : Development of the Snake Game in C
+Link        : <a href="https://github.com/ranpariyadeep" target="_blank">GitHub Repository</a>
+Dates       : Oct 2023 - Jan 2024 (Associated with TH Ingolstadt)
+Description : Created a console-based Snake Game featuring real-time movement and collision logic. Implemented  <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; entirely in the C language utilizing data structures and optimized for a Linux environment.
+Skills      : C (Programming Language), Linux, Data Structures
+`,
+            'education.txt': `
+Institution : Technische Hochschule Ingolstadt
+Degree      : Bachelor's degree, Computer Science (Informatik)
+Dates       : Oct 2023 - Feb 2027
+Location    : Ingolstadt, Germany
+
+Institution : Gujarat Secondary and Higher Secondary Education Board (GSEB)
+Degree      : Higher Secondary Certificate
+Dates       : 2007 - 2019
+Description : Secondary education focused on core subjects.
+`,
+            'contact.txt': `
+Email       : <a href="mailto:deepranpariyad@gmail.com" target="_blank">deepranpariyad@gmail.com</a>
+LinkedIn    : <a href="https://www.linkedin.com/in/ranpariyadeep" target="_blank">linkedin.com/in/ranpariyadeep</a>
+GitHub      : <a href="https://github.com/ranpariyadeep" target="_blank">github.com/ranpariyadeep</a>
+
+Feel free to reach out for collaborations or opportunities!
+`
+        };
+
+       async function typeWriter(text, element, delay = 10) {
+            return new Promise(resolve => {
+                let i = 0;
+                function type() {
+                    if (i < text.length) {
+                        element.innerHTML += text.charAt(i);
+                        i++;
+                        setTimeout(type, delay);
+                    } else {
+                        resolve();
+                    }
+                }
+                type();
+            });
+        }
+
+        async function executeCommand(commandName) {
+            terminalOutput.innerHTML = ''; 
+            const promptLine = document.createElement('p');
+            promptLine.innerHTML = `deep@macbook:~$ <span class="command-input">cat ${commandName}</span>`;
+            terminalOutput.appendChild(promptLine);
+            await typeWriter(`cat ${commandName}`, promptLine.querySelector('.command-input'), 50);
+
+            const content = commands[commandName];
+            if (content) {
+                const outputDiv = document.createElement('pre');
+                outputDiv.classList.add('command-output');
+                outputDiv.innerHTML = content.trim(); 
+                terminalOutput.appendChild(outputDiv);
+            } else {
+                const errorDiv = document.createElement('p');
+                errorDiv.classList.add('error-output');
+                errorDiv.textContent = `Error: '${commandName}' not found.`;
+                terminalOutput.appendChild(errorDiv);
+            }
+            terminalOutput.innerHTML += '<p>deep@macbook:~<span class="blink">_</span></p>'; 
+            terminalOutput.scrollTop = terminalOutput.scrollHeight; 
+        }
+
+        // Handle navigation clicks
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                // Check if the link has a data-command attribute before executing
+                const command = e.target.dataset.command;
+                
+                if (command) {
+                    executeCommand(command);
+                } else {
+                    // If no command, let the default link action (download) proceed
+                    // The e.preventDefault() above needs to be handled carefully here, 
+                    // but since the CV button is outside the navLinks loop, this check mostly protects the script.
+                    // Let's refine the listener to target only the nav <ul> links.
+                }
+            });
+        });
+
+        // Initial command on load
+        document.addEventListener('DOMContentLoaded', () => {
+            executeCommand('home.txt');
+        });
+    </script>
+</body>
+</html>
